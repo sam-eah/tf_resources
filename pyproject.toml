@@ -1,0 +1,10 @@
+[project]
+name = "tf-res"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "argparse>=1.4.0",
+    "boto3>=1.43.58",
+]
