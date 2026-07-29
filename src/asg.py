@@ -1,9 +1,9 @@
-from resource_handler import ResourceHandler
+from src.resource_handler import ResourceHandler
 import json
 import os
 from typing import Optional
 
-from utils import ACTION_TAG_KEY, BASE_FILTERS
+from src.utils import ACTION_TAG_KEY, BASE_FILTERS
 
 
 ASG_LIST = json.loads(os.environ["ASG_LIST"])

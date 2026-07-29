@@ -2,8 +2,8 @@
 
 from typing import Optional
 
-from utils import ACTION_TAG_KEY, BASE_FILTERS
-from resource_handler import ResourceHandler
+from src.utils import ACTION_TAG_KEY, BASE_FILTERS
+from src.resource_handler import ResourceHandler
 
 
 EC2_STATES_CODE = {

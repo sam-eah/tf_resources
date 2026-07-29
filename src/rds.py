@@ -2,9 +2,9 @@
 import time
 from typing import Optional
 
-from utils import ACTION_TAG_KEY, BASE_FILTERS_RDS
-from resource_handler import ResourceHandler
-from utils import tag_list_contains_all_required_tags
+from src.utils import ACTION_TAG_KEY, BASE_FILTERS_RDS
+from src.resource_handler import ResourceHandler
+from src.utils import tag_list_contains_all_required_tags
 
 
 def make_rds_resource(rds):

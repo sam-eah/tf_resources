@@ -1,10 +1,10 @@
 import argparse
 import boto3
-from asg import make_asg_resource
-from cw import make_cw_resource
-from ec2 import make_ec2_resource
-from rds import make_rds_resource
-from rs import make_rs_resource
+from src.asg import make_asg_resource
+from src.cw import make_cw_resource
+from src.ec2 import make_ec2_resource
+from src.rds import make_rds_resource
+from src.rs import make_rs_resource
 
 
 cloudwatch = boto3.client("cloudwatch")

@@ -2,8 +2,8 @@
 import time
 from typing import Optional
 
-from resource_handler import ResourceHandler
-from utils import ACTION_TAG_KEY, LAMBDA_ENVIRONMENT_TAG_KEY, LAMBDA_PROJECT_TAG_KEY, CURRENT_REGION, ACCOUNT_ID, LAMBDA_PROJECT_TAG_VALUE, LAMBDA_ENVIRONMENT_TAG_VALUE
+from src.resource_handler import ResourceHandler
+from src.utils import ACTION_TAG_KEY, LAMBDA_ENVIRONMENT_TAG_KEY, LAMBDA_PROJECT_TAG_KEY, CURRENT_REGION, ACCOUNT_ID, LAMBDA_PROJECT_TAG_VALUE, LAMBDA_ENVIRONMENT_TAG_VALUE
 
 
 def make_rs_resource(rs):
